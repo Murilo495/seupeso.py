@@ -1,1 +1,0 @@
-# seupeso.py
